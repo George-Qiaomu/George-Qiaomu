@@ -4,9 +4,9 @@ AI Builder，Minerva University 商科在读（2027 年 5 月毕业）。通过 
 
 作品集与个人产品（ReCreate、Clearly、Mote）：**[qiaomuli.com](https://qiaomuli.com/)**
 
-## 在深度汇谈做的两个 AI Skill
+## 两个工作中用过的 AI Skill
 
-我在深度汇谈做内容与客户运营（兼职，2026 年 8 月—10 月）时，把重复的人工流程做成了下面两个 Skill。
+我在上一份工作做内容与客户运营（兼职，2026 年 8 月—10 月）时，把重复的人工流程做成了下面两个 Skill。
 
 | Skill | 做什么 | 结果 |
 |---|---|---|
@@ -15,4 +15,4 @@ AI Builder，Minerva University 商科在读（2027 年 5 月毕业）。通过 
 
 ---
 
-**In English:** AI builder studying Business at Minerva University (Class of 2027), Claude Certified Architect. The two repos above are agent skills I built while running content and client operations at Team Coach Boost (深度汇谈): a Feishu → WeChat article pipeline (≈2–3 h → ≈30 min per post) and a conversation-to-CRM updater tracking 19 clients. Portfolio: [qiaomuli.com](https://qiaomuli.com/)
+**In English:** AI builder studying Business at Minerva University (Class of 2027), Claude Certified Architect. The two repos above are agent skills I built while running content and client operations in my previous (part-time) role: a Feishu → WeChat article pipeline (≈2–3 h → ≈30 min per post) and a conversation-to-CRM updater tracking 19 clients. Portfolio: [qiaomuli.com](https://qiaomuli.com/)
